@@ -1,0 +1,152 @@
+/*1. Basic page settings*/
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    background-color: #f4f4f4;
+    line-height: 1.6;
+}
+
+/*2. Navigation bar*/
+.navbar {
+    background-color: #333;
+    font-size: 1.2em;
+    padding: 1em;
+    text-align: center;
+    /*keeping navigation visible at the top*/
+    position: fixed;
+    top: 0%;
+    width: 100%;
+    z-index: 1000;
+}
+
+/*remove bullets and default spacing*/
+
+.navbar ul {
+    list-style: none;
+    margin: 0%;
+    padding: 0;
+
+}
+
+/*Displaying navigation links in one line*/
+
+.navbar li {
+    display: inline;
+    margin: 0 1em;
+}
+
+/*Style navigtion links*/
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Add a line when a link is hovered over*/
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* Main content */
+.main-conent {
+/*leave space for the fixed navigation bar*/
+    padding-top: 5em;
+}
+
+/*Style all main content section*/
+.main-conent section {
+    padding:  2em 1em;
+    text-align: center;
+}
+
+/*home section*/
+#home h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+
+#home p {
+    font-size: 1.2em;
+    color: #666;
+}
+
+/*Porfolio section*/
+.main-conent .portfolio-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 1em;
+}
+
+/*Style each project card*/
+.portfolio-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    margin: 1em;
+    padding: 1em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 30%;
+    box-sizing: border-box;
+    transition: transform 0.3s;
+}
+/*Style project headings*/
+.portfolio-item h3 {
+    font-weight: bold;
+    margin-bottom: 0.5em;
+}
+
+/*Style project description*/
+.portfolio-item p {
+    margin-bottom: 0.5em;
+    color: #666;
+}
+
+/*Making project image fill their cards*/
+.portfolio-item img {
+    width: 100%;
+    box-shadow: 0px, 2px, 5px rgba(0, 0, 0, 0.1);
+}
+
+/*portfolio hooover effect*/
+.portfolio-item:hover {
+    transform: scale(1.05);
+}
+
+/*footer*/
+#footer {
+    background-color: #222;
+    color: #fff;
+    padding: 2em;
+    text-align: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/*Responsive layout for smaller screens*/
+@media (max-width 768px) {
+    .portfolio-item {
+        width: calc(50% - 2em);
+    }
+}
+
+@media (max-width 560px) {
+    .portfolio-item {
+        width: calc(100% - 2em);
+    }
+}
+
+.navbar {
+    font-size: 1em;
+    padding: 0.75em 0.25em;
+}
+
+.navbar li {
+    margin: 0 0.4em;
+}
+
